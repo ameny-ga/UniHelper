@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Vector store data (can be regenerated)
+data/vector_store/
+
+# Uploaded documents (user data)
+data/uploads/
+
+# IDE
+.vscode/
+.idea/
